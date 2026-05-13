@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Márquez Cerámica Dental - Tarjeta Digital</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #008080;
+            --secondary-color: #004d4d;
+            --accent-color: #25d366; /* WhatsApp Green */
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .header {
+            background: white;
+            padding: 30px 20px;
+        }
+
+        .logo {
+            width: 100%;
+            max-height: 180px;
+            object-fit: contain;
+            margin-bottom: 15px;
+        }
+
+        .info {
+            padding: 0 20px 30px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        p.subtitle {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 25px;
+        }
+
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.2s, box-shadow 0.2s;
+            font-size: 1.1rem;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .btn i {
+            margin-right: 12px;
+            font-size: 1.3rem;
+        }
+
+        .btn-call {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .btn-whatsapp {
+            background-color: var(--accent-color);
+            color: white;
+        }
+
+        .services-preview {
+            margin-top: 30px;
+            text-align: left;
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .services-preview h3 {
+            font-size: 0.9rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        .services-preview ul {
+            list-style: none;
+            font-size: 0.8rem;
+            color: #555;
+        }
+
+        .services-preview li {
+            margin-bottom: 5px;
+        }
+
+        .footer {
+            padding: 15px;
+            font-size: 0.7rem;
+            color: #999;
+            background: #eee;
+        }
+
+        /* Mobile optimization */
+        @media (max-width: 350px) {
+            h1 { font-size: 1.2rem; }
+            .btn { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="header">
+            <!-- Ensure logo.jpg is in the same folder in GitHub -->
+            <img src="logo.jpg" alt="Logo Márquez Cerámica Dental" class="logo">
+        </div>
+
+        <div class="info">
+            <h1>Márquez</h1>
+            <p class="subtitle">CERÁMICA DENTAL</p>
+
+            <div class="buttons">
+                <a href="tel:5534365211" class="btn btn-call">
+                    <i class="fas fa-phone-alt"></i> Llamar ahora
+                </a>
+                <a href="https://wa.me/525534365211?text=Hola,%20solicito%20información%20sobre%20sus%20servicios" target="_blank" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+
+            <div class="services-preview">
+                <h3>Nuestros Trabajos:</h3>
+                <ul>
+                    <li>• Zirconia y E-Max</li>
+                    <li>• Prostodoncias Totales y Parciales</li>
+                    <li>• Flexibles Unilaterales y Bilaterales</li>
+                    <li>• Porcelana Libre de Metal</li>
+                    <li>• Signum Ceramics</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            &copy; 2024 Márquez Cerámica Dental | Especialistas en Prótesis
+        </div>
+    </div>
+
+</body>
+</html>
